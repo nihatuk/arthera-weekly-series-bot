@@ -1,0 +1,133 @@
+ARTHERA CLINIC – FİZYOTERAPİ GÜNDEM ÖZETİ (2026-11-29)
+========================================================================
+
+Bu e-posta otomatik derlenmiştir. Tıbbi öneri yerine geçmez.
+Kişisel durumunuz için fizyoterapistinize/hekiminize danışınız.
+
+GENEL ÖZET (Bu çalıştırma)
+------------------------------------------------------------------------
+• Cochrane (Sistematik Derleme): 0
+• PubMed (Hakemli Makale):      15
+• medRxiv (Ön Baskı/Preprint):  0
+• Haber & Blog (Google News):   73
+
+NOTLAR
+------------------------------------------------------------------------
+• Cochrane sistematik derlemeler genelde yüksek kanıt düzeyi sağlar.
+• medRxiv içerikleri ön baskıdır; hakem değerlendirmesinden geçmemiş olabilir.
+• Detay içerikler GitHub repo içinde out/ klasöründe dosya olarak saklanır.
+
+========================================================================
+BEL AĞRISI SERISI — DERLEME (2026-11-29)
+========================================================================
+Yeni kaynak sayısı: 48
+Dağılım: Cochrane=0 | PubMed=8 | medRxiv=0 | Haber=40
+GitHub dosyası: out/bel_agrisi/2026-11-29_20261129T160635Z.md
+
+B) PUBMED – Hakemli Makaleler
+------------------------------------------------------------------------
+Orijinal Başlık: Patient-Reported Traditional Chinese Medicine Service Quality in Urban Medical Groups: A Cross-Sectional SERVQUAL and Importance-Performance Analysis.
+Türkçe Başlık : Patient-reported traditional chinese medicine service quality in urban medical groups: a cross-sectional servqual and importance-performance analysis.
+Türkçe Özet   : Bu içerik patient-reported traditional chinese medicine service quality in urban medical groups: a cross-sectional servqual and importance-performance analysis. konusuna odaklanıyor. Öne çıkan başlıklar: patient preference and adherence. 2026. Anahtar kavramlar: patient, reported, traditional, chinese, medicine, service.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43107405/
+
+Orijinal Başlık: Development of a compartment-specific histopathological scoring system for evaluating cartilage endplate and intervertebral disc aging in C57BL/6J mice.
+Türkçe Başlık : Development of a compartment-specific histopathological scoring system for evaluating cartilage endplate and intervertebral disc aging in c57bl/6j mice.
+Türkçe Özet   : Bu içerik development of a compartment-specific histopathological scoring system for evaluating cartilage endplate and intervertebral disc aging in c57bl/6j mice. konusuna odaklanıyor. Öne çıkan başlıklar: osteoarthritis and cartilage open. 2026 dec. Anahtar kavramlar: cartilage, development, compartment, specific, histopathological, scoring.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43107177/
+
+Orijinal Başlık: Metabolic reprogramming in intervertebral disc degeneration: Mechanisms and potential therapeutic implications.
+Türkçe Başlık : Metabolic reprogramming in intervertebral disc degeneration: mechanisms and potential therapeutic implications.
+Türkçe Özet   : Bu içerik metabolic reprogramming in intervertebral disc degeneration: mechanisms and potential therapeutic implications. konusuna odaklanıyor. Öne çıkan başlıklar: journal of orthopaedic translation. 2026 nov. Anahtar kavramlar: metabolic, reprogramming, intervertebral, disc, degeneration, mechanisms.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43106765/
+
+
+D) HABER / BLOG – Gündem
+------------------------------------------------------------------------
+Başlık: Fizik tedavi sonrası belinde yaralar oluştu iddiası! ‘CİMER’e başvurdum, fotoğrafları gönderdim’ - Milliyet
+Özet  : Fizik tedavi sonrası belinde yaralar oluştu iddiası! Fizik tedavi sonrası belinde yaralar oluştu iddiası!
+Bağlantı: https://news.google.com/rss/articles/CBMizwFBVV95cUxPUmpSS2RjTThLNmZza2h2cWZib2lfTVZUVFIyYnMxbXFpX29qSmFXMnRQek9ndUhLckdyeVhScll3WkNYd0c3QTBybVVjR0NoSUR1S1VFXzZIUXk2aGphdldWNzJQUDB3WlhvUzdueklFOHZIdHpyVWU3SUhWRDUwNTJqaF9FNFhiNUR0UHZKTGM3UjBqNXFWa256eGtjNHZjLVBLN2RsNjVEZG5MZVlGVXNHMkNKZTZBQXpqWWFsVElhOTlaa0U1TGtBaUdueUU?oc=5
+
+Başlık: Diyarbakır'da şok iddia! Fizik tedavi kabusa dönüştü: Belinde yaralar oluşan genç acil ameliyata alındı - A Haber
+Özet  : Fizik tedavi kabusa dönüştü: Belinde yaralar oluşan genç acil ameliyata alındı &nbsp;&nbsp; A Haber Fizik tedavi kabusa dönüştü: Belinde yaralar oluşan genç acil ameliyata alındı - A Haber.
+Bağlantı: https://news.google.com/rss/articles/CBMiiwFBVV95cUxOckxKdHBibVhVRTE0bXRDN2ZTaFJlSnFUYWJHS055SGxwNGdPbkxqRWNFNXM2bEF6emhpckNxdy1fOU03Y2JSaW02aFJ1NzFHaHdHRHBqZEhTT1d1LUo5enJlcy04UTNTM3JXSFhPczhGa05mT1E1VmZOOTRXZmNPX2lBcFZ4d3F1eUY0?oc=5
+
+Başlık: Fizik Tedavi Sonrası Enfeksiyona Suç Duyurusu - Akdeniz Gazetesi
+Özet  : Fizik Tedavi Sonrası Enfeksiyona Suç Duyurusu &nbsp;&nbsp; Akdeniz Gazetesi Fizik Tedavi Sonrası Enfeksiyona Suç Duyurusu - Akdeniz Gazetesi.
+Bağlantı: https://news.google.com/rss/articles/CBMigwFBVV95cUxQRW9SXzNNZW9sT3Jvdi14V2xSNjU0aW9MZnRSbVBlaG1kQjRRaFVLS0YtclJ5T2QzTFZqTmN6LS1WQkttVlhtNFZtcVI0YWJCbUJldS1TOW1keml4Ty1CdWJGcDAwbzEyUlRDOU45OGFBX0NUazlhSDVmMloxdHJwc0xicw?oc=5
+
+
+========================================================================
+SKOLYOZ SERISI — DERLEME (2026-11-29)
+========================================================================
+Yeni kaynak sayısı: 27
+Dağılım: Cochrane=0 | PubMed=2 | medRxiv=0 | Haber=25
+GitHub dosyası: out/skolyoz/2026-11-29_20261129T160635Z.md
+
+B) PUBMED – Hakemli Makaleler
+------------------------------------------------------------------------
+Orijinal Başlık: Traditional Beliefs, Alternative Care, and Surgical Perceptions Among Patients with Scoliosis in Nigeria.
+Türkçe Başlık : Traditional beliefs, alternative care, and surgical perceptions among patients with skolyoz in nigeria.
+Türkçe Özet   : Bu içerik traditional beliefs, alternative care, and surgical perceptions among patients with skolyoz in nigeria. konusuna odaklanıyor. Öne çıkan başlıklar: nigerian journal of clinical practice. 2026 nov 1. Anahtar kavramlar: traditional, beliefs, alternative, care, surgical, perceptions.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43082273/
+
+Orijinal Başlık: Immediate spinal and paraspinal muscle responses to Schroth Method exercises in adolescent idiopathic scoliosis: a real-time three-dimensional ultrasonography study.
+Türkçe Başlık : Immediate spinal and paraspinal muscle responses to schroth method egzersizs in adolescent idiopathic skolyoz: a real-time three-dimensional ultrasonography study.
+Türkçe Özet   : Bu içerik immediate spinal and paraspinal muscle responses to schroth method egzersizs in adolescent idiopathic skolyoz: a real-time three-dimensional ultrasonography study. konusuna odaklanıyor. Öne çıkan başlıklar: bmc musculoskeletal disorders. 2026 aug 28. Anahtar kavramlar: immediate, spinal, paraspinal, muscle, responses, schroth.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43079413/
+
+
+D) HABER / BLOG – Gündem
+------------------------------------------------------------------------
+Başlık: Kıyafetler skolyoz hakında ipucu veriyor - Ekonomim
+Özet  : Kıyafetler skolyoz hakında ipucu veriyor &nbsp;&nbsp; Ekonomim Kıyafetler skolyoz hakında ipucu veriyor - Ekonomim.
+Bağlantı: https://news.google.com/rss/articles/CBMijwFBVV95cUxOS0JteHJJdHhmVW9GZldDMEpHeldFSi1CMHViM2hSTlQ3VHRUeVVXZm1aU2RjYXVSOXZBY0wyMmR6cnJLWWZ6OVRNeDlyZjhsVnBYVElNbmRGMzZXZ3V1Nll1RUNQT1dhUUpVOW1XYkpZN1IydmJqMVZBaUJIOWRSQXYzaU5BakViQ1B6aDl0SQ?oc=5
+
+Başlık: Duruş bozukluğu skolyoz işareti olabilir - Samsun Güncel Haber
+Özet  : Duruş bozukluğu skolyoz işareti olabilir &nbsp;&nbsp; Samsun Güncel Haber Duruş bozukluğu skolyoz işareti olabilir - Samsun Güncel Haber.
+Bağlantı: https://news.google.com/rss/articles/CBMimwFBVV95cUxNbEZCbE5PS1NoclNmTjUya3g0b3BTRGRwaUczQ0N2U0EtSXRlUVJDT0hRZVFFSWFzOW9tSWdIczVKb1pnVk1kNFpoWGN3XzJjS2tqc2VwcGJUWFNMZ0NCcVBVSjFIQjJuQ2JnUnljMW5oOEFKc2hpWjRVUGNpNDk3aWxBWVJ6SExUQThuc2NLRUt3dE8xVVVGTmV0c9IBmwFBVV95cUxNbEZCbE5PS1NoclNmTjUya3g0b3BTRGRwaUczQ0N2U0EtSXRlUVJDT0hRZVFFSWFzOW9tSWdIczVKb1pnVk1kNFpoWGN3XzJjS2tqc2VwcGJUWFNMZ0NCcVBVSjFIQjJuQ2JnUnljMW5oOEFKc2hpWjRVUGNpNDk3aWxBWVJ6SExUQThuc2NLRUt3dE8xVVVGTmV0cw?oc=5
+
+Başlık: Duruş bozukluğu skolyoz işareti olabilir - Bölgenin Sesi Gazetesi
+Özet  : Duruş bozukluğu skolyoz işareti olabilir &nbsp;&nbsp; Bölgenin Sesi Gazetesi Duruş bozukluğu skolyoz işareti olabilir - Bölgenin Sesi Gazetesi.
+Bağlantı: https://news.google.com/rss/articles/CBMifkFVX3lxTE5DdG1UYWk1SG8xZ2JSalpSSnozMkY4YjRic1JmSkJnN1FRQWF0X25BbnhPQ3NLN2ptUTJLTXBFU29yMVJYUWdELXdrM1BsTmI0OFVNNDZrb2txYlB1SHR3Y2JLemVTY3R1Q0hNWDI5RUs3VkNaX1V4VFktcDRtUQ?oc=5
+
+
+========================================================================
+OMUZ SERISI — DERLEME (2026-11-29)
+========================================================================
+Yeni kaynak sayısı: 13
+Dağılım: Cochrane=0 | PubMed=5 | medRxiv=0 | Haber=8
+GitHub dosyası: out/omuz/2026-11-29_20261129T160635Z.md
+
+B) PUBMED – Hakemli Makaleler
+------------------------------------------------------------------------
+Orijinal Başlık: Efficacy of Physical Activity Interventions in Athletic Rehabilitation for Musculoskeletal Injuries: A Systematic Review.
+Türkçe Başlık : Efficacy of physical activity interventions in athletic rehabilitasyon for musculoskeletal injuries: a sistematik derleme.
+Türkçe Özet   : Bu içerik efficacy of physical activity interventions in athletic rehabilitasyon for musculoskeletal injuries: a sistematik derleme. konusuna odaklanıyor. Öne çıkan başlıklar: journal of visualized experiments : jove. 2026 nov 20. Anahtar kavramlar: efficacy, physical, activity, interventions, athletic, rehabilitasyon.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43102359/
+
+Orijinal Başlık: Efficacy and safety of extracorporeal shockwave therapy for frozen shoulder: A systematic review and meta-analysis.
+Türkçe Başlık : Efficacy and safety of extracorporeal shockwave therapy for donuk omuz: a sistematik derleme and meta-analiz.
+Türkçe Özet   : Bu içerik efficacy and safety of extracorporeal shockwave therapy for donuk omuz: a sistematik derleme and meta-analiz. konusuna odaklanıyor. Öne çıkan başlıklar: the journal of international medical research. 2026 nov. Anahtar kavramlar: efficacy, safety, extracorporeal, shockwave, therapy, frozen.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43098973/
+
+Orijinal Başlık: Therapeutic Ultrasound for Musculoskeletal Pain: A Critical Narrative Review of Clinical Outcomes, Treatment Parameters, and Reporting Quality.
+Türkçe Başlık : Therapeutic ultrasound for musculoskeletal pain: a critical narrative review of clinical outcomes, treatment parameters, and reporting quality.
+Türkçe Özet   : Bu içerik therapeutic ultrasound for musculoskeletal ağrı: a critical narrative review of clinical sonuçs, treatment parameters, and reporting quality. konusuna odaklanıyor. Öne çıkan başlıklar: healthcare (basel, switzerland). 2026 nov 11. Anahtar kavramlar: therapeutic, ultrasound, musculoskeletal, ağrı, critical, narrative.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43089165/
+
+
+D) HABER / BLOG – Gündem
+------------------------------------------------------------------------
+Başlık: Bayburt Devlet Hastanesi'nde İlk Ters Omuz Protezi - Bayburt Haber
+Özet  : Bayburt Devlet Hastanesi'nde İlk Ters Omuz Protezi &nbsp;&nbsp; Bayburt Haber Bayburt Devlet Hastanesi'nde İlk Ters Omuz Protezi - Bayburt Haber.
+Bağlantı: https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaGVxX2dTbWJsbWc5M1ZIQjQxTldieDBXV1ViRVVibFR3T3ZudzdGOS1WLVh3OE1WaE82cWZHeUgzaVJvcFhmQVhBSFBJQWNTUHNhaEZDRkw5ckc1M3VJNUwwZjJ3SlJLYVlMaWpJZUlTSVBqbDRFaEVpOGFEVHNkZFRuMkFNTXo5djY4?oc=5
+
+Başlık: Bayburt’ta ters omuz protezi ameliyatı başarıyla yapıldı - Medya Gazete
+Özet  : Bayburt’ta ters omuz protezi ameliyatı başarıyla yapıldı &nbsp;&nbsp; Medya Gazete Bayburt’ta ters omuz protezi ameliyatı başarıyla yapıldı - Medya Gazete.
+Bağlantı: https://news.google.com/rss/articles/CBMikwFBVV95cUxOYVloMVl3X2pHUnlnQ1N0al9ULWYtcmFxWC0xUkcxVjV1UmxmeVRVenlCV1N4bmVWVnJTbkk0TkpBd0hybzNDQk5EaHJfUXJJd21zM3pleG5xdHBYbnFyRHNxeWUwd1MxSTRPUjU4NzdFWlpGME1QTno3NkZXVmExSWdJaFNwYjc1N0J4eEpfa09jMms?oc=5
+
+Başlık: Bayburt Devlet Hastanesinde omuz kireçlenmesine ters omuz protezi ameliyatı yapıldı - https://www.gazeteburdur.com.tr/
+Özet  : Bayburt Devlet Hastanesinde omuz kireçlenmesine ters omuz protezi ameliyatı yapıldı &nbsp;&nbsp; https://www.gazeteburdur.com.tr/ Bayburt Devlet Hastanesinde omuz kireçlenmesine ters omuz protezi ameliyatı yapıldı - https://www.gazeteburdur.com.tr/.
+Bağlantı: https://news.google.com/rss/articles/CBMivgFBVV95cUxNZWZHelFxVVhIM3VDTENBa0szRFdEQnY1RGVERXZUVGJmYU9PUHE4RG5JWWRGRFY0RkFjQk4tYzZMRXVWOEMtRDMwSkRDbnRHcXdZeEVmMmR1eUpqSXZ6enFCbzd1UGNJSEpVak9TRzZiYjBUU0ZSSkZnWkpMU1Z5Wnl2aDgwM3laTGYxeUxzSXlFaUlOMVpBeFdUMDg1N0M0LW5UcHJSTHNmMVBwbjFUNzlvSkI5bWk4TzR6XzJR?oc=5
+
