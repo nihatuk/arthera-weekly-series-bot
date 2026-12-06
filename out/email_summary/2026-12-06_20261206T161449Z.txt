@@ -1,0 +1,146 @@
+ARTHERA CLINIC – FİZYOTERAPİ GÜNDEM ÖZETİ (2026-12-06)
+========================================================================
+
+Bu e-posta otomatik derlenmiştir. Tıbbi öneri yerine geçmez.
+Kişisel durumunuz için fizyoterapistinize/hekiminize danışınız.
+
+GENEL ÖZET (Bu çalıştırma)
+------------------------------------------------------------------------
+• Cochrane (Sistematik Derleme): 1
+• PubMed (Hakemli Makale):      20
+• medRxiv (Ön Baskı/Preprint):  0
+• Haber & Blog (Google News):   47
+
+NOTLAR
+------------------------------------------------------------------------
+• Cochrane sistematik derlemeler genelde yüksek kanıt düzeyi sağlar.
+• medRxiv içerikleri ön baskıdır; hakem değerlendirmesinden geçmemiş olabilir.
+• Detay içerikler GitHub repo içinde out/ klasöründe dosya olarak saklanır.
+
+========================================================================
+BEL AĞRISI SERISI — DERLEME (2026-12-06)
+========================================================================
+Yeni kaynak sayısı: 42
+Dağılım: Cochrane=1 | PubMed=8 | medRxiv=0 | Haber=33
+GitHub dosyası: out/bel_agrisi/2026-12-06_20261206T161436Z.md
+
+A) COCHRANE – Sistematik Derlemeler
+------------------------------------------------------------------------
+Orijinal Başlık: Surgical interventions for adults with low back pain with or without spine‐related leg pain or degenerative lumbar spinal abnormalities: an overview of systematic reviews of randomised controlled trials
+Türkçe Başlık : Surgical interventions for adults with bel ağrısı with or without spine‐related leg pain or degenerative lomber (bel bölgesi) spinal abnormalities: an overview of sistematik derlemes of randomised controlled klinik çalışmas
+Türkçe Özet   : Bu içerik surgical interventions for adults with bel ağrısı with or without spine‐related leg ağrı or degenerative lomber (bel bölgesi) spinal abnormalities: an overview of sistematik derlemes of randomised controlled klinik çalışmas konusuna odaklanıyor. Anahtar kavramlar: ağrı, surgical, interventions, adults, low, back.
+Bağlantı: https://www.cochranelibrary.com/en/cdsr/doi/10.1002/14651858.CD014692/null
+
+
+B) PUBMED – Hakemli Makaleler
+------------------------------------------------------------------------
+Orijinal Başlık: From Complication to Correction: A Minimally Invasive Solution for Repairing Lumbar Pseudomeningocele with TachoSil post Iatrogenic Dural Tear using Uniportal Endoscopic Surgery - A Case Report.
+Türkçe Başlık : From complication to correction: a minimally invasive solution for repairing lomber (bel bölgesi) pseudomeningocele with tachosil post iatrogenic dural tear using uniportal endoscopic surgery - a case report.
+Türkçe Özet   : Bu içerik from complication to correction: a minimally invasive solution for repairing lomber (bel bölgesi) pseudomeningocele with tachosil post iatrogenic dural tear using uniportal endoscopic surgery - a case report. konusuna odaklanıyor. Öne çıkan başlıklar: journal of orthopaedic case reports. 2026 dec. Anahtar kavramlar: case, complication, correction, minimally, invasive, solution.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43144345/
+
+Orijinal Başlık: Sciatic Nerve Schwannoma Masquerading a Prolapsed Intervertebral Disc Disease.
+Türkçe Başlık : Sciatic nerve schwannoma masquerading a prolapsed intervertebral disc disease.
+Türkçe Özet   : Bu içerik sciatic nerve schwannoma masquerading a prolapsed intervertebral disc disease. konusuna odaklanıyor. Öne çıkan başlıklar: journal of orthopaedic case reports. 2026 dec. Anahtar kavramlar: sciatic, nerve, schwannoma, masquerading, prolapsed, intervertebral.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43144220/
+
+Orijinal Başlık: Changing Gears in Spine Surgery: From Open and Minimally Invasive to Navigation, Endoscopy and Robotic Fusion (AI Aided ROeLIF)- The Imperative to Adapt.
+Türkçe Başlık : Changing gears in spine surgery: from open and minimally invasive to navigation, endoscopy and robotic fusion (ai aided roelif)- the imperative to adapt.
+Türkçe Özet   : Bu içerik changing gears in spine surgery: from open and minimally invasive to navigation, endoscopy and robotic fusion (ai aided roelif)- the imperative to adapt. konusuna odaklanıyor. Öne çıkan başlıklar: journal of orthopaedic case reports. 2026 dec. Anahtar kavramlar: changing, gears, spine, surgery, open, minimally.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43144037/
+
+
+D) HABER / BLOG – Gündem
+------------------------------------------------------------------------
+Başlık: Bel ağrısı ve kronik ağrıyla mücadelede reçete hareket! - İndigo Dergisi
+Özet  : Bel ağrısı ve kronik ağrıyla mücadelede reçete hareket! Bel ağrısı ve kronik ağrıyla mücadelede reçete hareket!
+Bağlantı: https://news.google.com/rss/articles/CBMiekFVX3lxTFBSeEoxTTBLOFBHa2NxM2kzWi1QallWdzFJdE5GY3FzTi1obmZobC1JUnpSWXRlWjNaTnluQmI5ZDhwa0hYNzNnUUlmUURFanR0eTN6RDRQaGFiTEpGV1RYeUJHa1FjazZQbGhDSkl0dmVYYnNrTk13Y3JB?oc=5
+
+Başlık: Bel fıtığı olan her hastaya ameliyat gerekmez - Ekonomim
+Özet  : Bel fıtığı olan her hastaya ameliyat gerekmez &nbsp;&nbsp; Ekonomim Bel fıtığı olan her hastaya ameliyat gerekmez - Ekonomim.
+Bağlantı: https://news.google.com/rss/articles/CBMilgFBVV95cUxNaFVhWjlRcXVvdmEtQWgxU2g1T0tKcUlyb1pDM3ZtZlNNdldLQ3ZvT3BJYXhvWU9FcHVEanoyNVE3b1N6VWo5eXRNcmJLcHhCSjVTSVdXb0c4MzhTNDlnc1V0VnNOLXJIMWJaYkNzUzZ6ekZaUEJRRlhsVXU2eGt3d2JxZ2RTZ0hJQmxMY3huM3prVS1jQ3c?oc=5
+
+Başlık: Hangi hastalıkların habercisi olabilir? Bel ağrısının en yaygın 7 nedeni - Evrensel
+Özet  : Bel ağrısının en yaygın 7 nedeni &nbsp;&nbsp; Evrensel Bel ağrısının en yaygın 7 nedeni - Evrensel.
+Bağlantı: https://news.google.com/rss/articles/CBMirwFBVV95cUxNSjdpN2FCVFY5ZEFxaXNVbFJzTzh5Q2MyOTZlZzhlZWFqNWlXTWVTYkFXRS1ic3ozYVNVb2pvVDFpX1VuaTZ3cUY4X0I2SUliOHhkVTh3d3JtOU5Ba2hOMDNfaXRuR0VPRXVWTk04UXYtOWd6ZDN1V1RhM2FMMUZEbzZSamRiZ19VSzJyVGctd2pOMmhWdlpkcDcxUGJRXzhPU1VvR3dOQnU5aC12b3dr?oc=5
+
+
+========================================================================
+SKOLYOZ SERISI — DERLEME (2026-12-06)
+========================================================================
+Yeni kaynak sayısı: 14
+Dağılım: Cochrane=0 | PubMed=5 | medRxiv=0 | Haber=9
+GitHub dosyası: out/skolyoz/2026-12-06_20261206T161436Z.md
+
+B) PUBMED – Hakemli Makaleler
+------------------------------------------------------------------------
+Orijinal Başlık: Convex-Dominant Neuromuscular Control and Enhanced Common Synaptic Input During Sustained Contraction in Adolescents With Thoracolumbar or Lumbar Idiopathic Scoliosis.
+Türkçe Başlık : Convex-dominant neuromuscular control and enhanced common synaptic input during sustained contraction in adolescents with thoracolomber (bel bölgesi) or lomber (bel bölgesi) idiopathic skolyoz.
+Türkçe Özet   : Bu içerik convex-dominant neuromuscular control and enhanced common synaptic input during sustained contraction in adolescents with thoracolomber (bel bölgesi) or lomber (bel bölgesi) idiopathic skolyoz. konusuna odaklanıyor. Öne çıkan başlıklar: global spine journal. 2026 dec 4. Anahtar kavramlar: convex, dominant, neuromuscular, control, enhanced, common.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43137594/
+
+Orijinal Başlık: Exercise type and therapist supervision frequency in adolescent idiopathic scoliosis: A systematic review and meta-analysis.
+Türkçe Başlık : Egzersiz type and therapist supervision frequency in adolescent idiopathic skolyoz: a sistematik derleme and meta-analiz.
+Türkçe Özet   : Bu içerik egzersiz type and therapist supervision frequency in adolescent idiopathic skolyoz: a sistematik derleme and meta-analiz. konusuna odaklanıyor. Öne çıkan başlıklar: technology and health care : official journal of the european society for engineering and medicine. 2026 dec 3. Anahtar kavramlar: egzersiz, type, therapist, supervision, frequency, adolescent.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43129946/
+
+Orijinal Başlık: Disparities in gait between adolescent idiopathic scoliosis patients and healthy matched controls.
+Türkçe Başlık : Disparities in gait between adolescent idiopathic skolyoz patients and healthy matched controls.
+Türkçe Özet   : Bu içerik disparities in gait between adolescent idiopathic skolyoz patients and healthy matched controls. konusuna odaklanıyor. Öne çıkan başlıklar: gait & posture. 2026 nov 21. Anahtar kavramlar: gait, disparities, between, adolescent, idiopathic, skolyoz.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43125689/
+
+
+D) HABER / BLOG – Gündem
+------------------------------------------------------------------------
+Başlık: Mersin Büyükşehir Belediyesi'nin Tarsus'taki Sağlıklı Yaşam Danışma Merkezi'nde 16 bin 250 hizmet - Anka Haber
+Özet  : Mersin Büyükşehir Belediyesi'nin Tarsus'taki Sağlıklı Yaşam Danışma Merkezi'nde 16 bin 250 hizmet &nbsp;&nbsp; Anka Haber Mersin Büyükşehir Belediyesi'nin Tarsus'taki Sağlıklı Yaşam Danışma Merkezi'nde 16 bin 250 hizmet - Anka Haber.
+Bağlantı: https://news.google.com/rss/articles/CBMizwFBVV95cUxQck9BTmxxd0xHRjhHTWtJakRUSG43bTdVRktmajdQdWxaWjgwaHowSUpLSVJzMHVxbUhsa0c0NHNxcXd0VllMbHAwS1hIYVlJaXZUclNXNVp5UUFTRFk5TXA1RUhWem1Yc0xQM0o4Vi1kUlFuVExOMGZIaU04THh3SDVtSEIxWGRNR0JJUlJaRENCOGRlMVB0MTh0dWJ5MDBLWkd2RUtXWHpPWkpRWWl0bmZ5ZjEtQlBtWms1OHpfdTUtZkhVTGJlU3JNVWN4ak0?oc=5
+
+Başlık: 12 Yıllık Sevgi Hikâyesi: Birbirlerinin Hayata Tutunan Dalı Oldular - Edirne Haber Gazetesi
+Özet  : 12 Yıllık Sevgi Hikâyesi: Birbirlerinin Hayata Tutunan Dalı Oldular &nbsp;&nbsp; Edirne Haber Gazetesi 12 Yıllık Sevgi Hikâyesi: Birbirlerinin Hayata Tutunan Dalı Oldular - Edirne Haber Gazetesi.
+Bağlantı: https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZVNUUmp5aUtjeU9VM2xOTEpPMlFwU0x1VVpXdHdKenNvd2kzcXlYOGh4V0hYTzhYZTRtamVDMjdYNUFOaFg5dGdOSnM4c1RGVkFnWXlXUGRkdTlDRlFfbU9MMjRRYmp2ek1PLVI0S1ZxQ1NXeU9SdXFpQkh6V3VyY3BLZWlycmRjQkg5a0VQR3RuNHF5VGE4RTJiN2VuUmZHUUVwMG5TYWLSAagBQVVfeXFMTWVTVFJqeWlLY3lPVTNsTkxKTzJRcFNMdVVaV3R3Snpzb3dpM3F5WDhoeFdIWE84WGU0bWplQzI3WDVBTmhYOXRnTkpzOHNURlZBZ1l5V1BkZHU5Q0ZRX21PTDI0UWJqdnpNTy1SNEtWcUNTV3lPUnVxaUJIeld1cmNwS2VpcnJkY0JIOWtFUEd0bjRxeVRhOEUyYjdlblJmR1FFcDBuU2Fi?oc=5
+
+Başlık: Fizyoterapist Şevval Cihan, Söğütlü’de Kendi Kliniğini Açtı - Akçaabat Haber
+Özet  : Fizyoterapist Şevval Cihan, Söğütlü’de Kendi Kliniğini Açtı &nbsp;&nbsp; Akçaabat Haber Fizyoterapist Şevval Cihan, Söğütlü’de Kendi Kliniğini Açtı - Akçaabat Haber.
+Bağlantı: https://news.google.com/rss/articles/CBMitgFBVV95cUxOUVFKTFlqSVdyZ09INzVqOEszZ180X04yTHFOTDZZcDBKMkpIVWlLWFNJQmhjOHNhOEM2U0I1OWlMdHlxNTMzanVPbFhOWWFIOGZ2d2twMDBLV0Q4UkQwdk5SUG9wTXV4U1RMazF1clBiM3V4YVBKRUlkUmwzUkVjNGFFNHFOTURSSUVZZmM0OHVMRWxuUV9QTVJrb254MDZ2RlRXRjR6dXRYSEt5R2RQV0Jzbjd1QdIBtgFBVV95cUxOUVFKTFlqSVdyZ09INzVqOEszZ180X04yTHFOTDZZcDBKMkpIVWlLWFNJQmhjOHNhOEM2U0I1OWlMdHlxNTMzanVPbFhOWWFIOGZ2d2twMDBLV0Q4UkQwdk5SUG9wTXV4U1RMazF1clBiM3V4YVBKRUlkUmwzUkVjNGFFNHFOTURSSUVZZmM0OHVMRWxuUV9QTVJrb254MDZ2RlRXRjR6dXRYSEt5R2RQV0Jzbjd1QQ?oc=5
+
+
+========================================================================
+OMUZ SERISI — DERLEME (2026-12-06)
+========================================================================
+Yeni kaynak sayısı: 12
+Dağılım: Cochrane=0 | PubMed=7 | medRxiv=0 | Haber=5
+GitHub dosyası: out/omuz/2026-12-06_20261206T161436Z.md
+
+B) PUBMED – Hakemli Makaleler
+------------------------------------------------------------------------
+Orijinal Başlık: Clinical applications of extracorporeal shock wave therapy for cervicogenic headache: a narrative review.
+Türkçe Başlık : Clinical applications of extracorporeal shock wave therapy for cervicogenic headache: a narrative review.
+Türkçe Özet   : Bu içerik clinical applications of extracorporeal shock wave therapy for cervicogenic headache: a narrative review. konusuna odaklanıyor. Öne çıkan başlıklar: frontiers in neurology. 2026. Anahtar kavramlar: clinical, applications, extracorporeal, shock, wave, therapy.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43135349/
+
+Orijinal Başlık: Short-term clinical outcomes of extracorporeal shock wave therapy and exploratory associations with baseline MRI T2 mapping in rotator cuff lesions: a retrospective study.
+Türkçe Başlık : Short-term clinical outcomes of extracorporeal shock wave therapy and exploratory associations with baseline mri t2 mapping in rotator manşet lesions: a retrospective study.
+Türkçe Özet   : Bu içerik short-term clinical sonuçs of extracorporeal shock wave therapy and exploratory associations with baseline mri t2 mapping in rotator manşet lesions: a retrospective study. konusuna odaklanıyor. Öne çıkan başlıklar: frontiers in medicine. 2026. Anahtar kavramlar: short, term, clinical, sonuçs, extracorporeal, shock.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43134447/
+
+Orijinal Başlık: The effect of scapular stabilizing exercises on muscle strength and shoulder joint function in competitive archers.
+Türkçe Başlık : The effect of scapular stabilizing egzersizs on muscle strength and omuz joint function in competitive archers.
+Türkçe Özet   : Bu içerik the effect of scapular stabilizing egzersizs on muscle strength and omuz joint fonksiyon in competitive archers. konusuna odaklanıyor. Öne çıkan başlıklar: plos one. 2026. Anahtar kavramlar: effect, scapular, stabilizing, egzersizs, muscle, strength.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43131190/
+
+
+D) HABER / BLOG – Gündem
+------------------------------------------------------------------------
+Başlık: Kaygı bozuklukları kardiyovasküler veya sindirim sistemi semptomlarıyla kendini gösterdiğinde... - Vietnam.vn
+Özet  : Kaygı bozuklukları kardiyovasküler veya sindirim sistemi semptomlarıyla kendini gösterdiğinde... Kaygı bozuklukları kardiyovasküler veya sindirim sistemi semptomlarıyla kendini gösterdiğinde...
+Bağlantı: https://news.google.com/rss/articles/CBMikgFBVV95cUxPNnhNdUZkLWxNdTBHUGpDRVdvWUhMMkwwdVBzX2xvM1FrSkRVN0ZQZ0hWZTBVSDdvMXNUdXJHMVcwY0dMTm94OW53X3BiaDloTU53YmoyVnc4ODNRWXBUaUV6MnRaRjBrZlVOWmFWM1VpdzFkckxiVVN1SWQ5LTZsRnVnRjJOZnJaV3RoaUszTXhhQQ?oc=5
+
+Başlık: Küçük hücreli akciğer kanserinin göz ardı edilen 9 belirtisi - https://www.urfabaraj.com/
+Özet  : Küçük hücreli akciğer kanserinin göz ardı edilen 9 belirtisi &nbsp;&nbsp; https://www.urfabaraj.com/ Küçük hücreli akciğer kanserinin göz ardı edilen 9 belirtisi - https://www.urfabaraj.com/.
+Bağlantı: https://news.google.com/rss/articles/CBMilwFBVV95cUxPNXR6bG9yUjh0M2xDd2lJcDBJbFE3aGlQQVdWakhlNUkzTGR0d25pSXVpV2NHVUE4NXhmcy1LTlFDU0VlNWRHZlVpT0d5eUVTRGFhTVFlbVpCM0J1WmNWQ1JmM0lGTDRxeGhPS0t6Wm0tOElTQWpfRTdNcEg1UmVQV3lhRlJDSmFfVHlvZXNZSTFjbk0zemlN?oc=5
+
+Başlık: Boyun Ağrısı Olanlar Dikkat! Bu Belirtiler Fıtık Habercisi Olabilir - Adapazarı Akşam Haberleri Gazetesi
+Özet  : Bu Belirtiler Fıtık Habercisi Olabilir &nbsp;&nbsp; Adapazarı Akşam Haberleri Gazetesi Bu Belirtiler Fıtık Habercisi Olabilir - Adapazarı Akşam Haberleri Gazetesi.
+Bağlantı: https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZGZwSlE0a3oyUjM0bDhVeHlmckJCZUdCdjNsWnhjOVRtdXNDX19GWTh5V3lydk5LZldEaXVRTzBYQjNjSUs5SGVzTnNZSDF5b0N0bjFRTHRuQ1hkQ3BXalVVRzhnQlJxSkZONFppS3FMX0dQeGZiZk9CdGs1U1BUeW9OMmRQa19LTjV5aEpDUEFPWWpiOEpxaFRBdUkzMlZFNnZDMTBKTFVuajRqRjFmVGtXb0cwSlRkRjM40gG7AUFVX3lxTE5kZnBKUTRrejJSMzRsOFV4eWZyQkJlR0J2M2xaeGM5VG11c0NfX0ZZOHlXeXJ2TktmV0RpdVFPMFhCM2NJSzlIZXNOc1lIMXlvQ3RuMVFMdG5DWGRDcFdqVVVHOGdCUnFKRk40WmlLcUxfR1B4ZmJmT0J0azVTUFR5b04yZFBrX0tONXloSkNQQU9ZamI4SnFoVEF1STMyVkU2dkMxMEpMVW5qNGpGMWZUa1dvRzBKVGRGMzg?oc=5
+
