@@ -1,0 +1,139 @@
+ARTHERA CLINIC – FİZYOTERAPİ GÜNDEM ÖZETİ (2026-12-13)
+========================================================================
+
+Bu e-posta otomatik derlenmiştir. Tıbbi öneri yerine geçmez.
+Kişisel durumunuz için fizyoterapistinize/hekiminize danışınız.
+
+GENEL ÖZET (Bu çalıştırma)
+------------------------------------------------------------------------
+• Cochrane (Sistematik Derleme): 0
+• PubMed (Hakemli Makale):      14
+• medRxiv (Ön Baskı/Preprint):  0
+• Haber & Blog (Google News):   48
+
+NOTLAR
+------------------------------------------------------------------------
+• Cochrane sistematik derlemeler genelde yüksek kanıt düzeyi sağlar.
+• medRxiv içerikleri ön baskıdır; hakem değerlendirmesinden geçmemiş olabilir.
+• Detay içerikler GitHub repo içinde out/ klasöründe dosya olarak saklanır.
+
+========================================================================
+BEL AĞRISI SERISI — DERLEME (2026-12-13)
+========================================================================
+Yeni kaynak sayısı: 43
+Dağılım: Cochrane=0 | PubMed=8 | medRxiv=0 | Haber=35
+GitHub dosyası: out/bel_agrisi/2026-12-13_20261213T224302Z.md
+
+B) PUBMED – Hakemli Makaleler
+------------------------------------------------------------------------
+Orijinal Başlık: Astragalus polysaccharides ameliorate intervertebral disc degeneration by regulating the AGEs/RAGE pathway to inhibit ferroptosis in nucleus pulposus cells.
+Türkçe Başlık : Astragalus polysaccharides ameliorate intervertebral disc degeneration by regulating the ages/rage pathway to inhibit ferroptosis in nucleus pulposus cells.
+Türkçe Özet   : Bu içerik astragalus polysaccharides ameliorate intervertebral disc degeneration by regulating the ages/rage pathway to inhibit ferroptosis in nucleus pulposus cells. konusuna odaklanıyor. Öne çıkan başlıklar: cellular signalling. 2026 dec 12. Anahtar kavramlar: astragalus, polysaccharides, ameliorate, intervertebral, disc, degeneration.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43180151/
+
+Orijinal Başlık: Case Report: Supernumerary thoracolumbar vertebrae in a young man.
+Türkçe Başlık : Case report: supernumerary thoracolomber (bel bölgesi) vertebrae in a young man.
+Türkçe Özet   : Bu içerik case report: supernumerary thoracolomber (bel bölgesi) vertebrae in a young man. konusuna odaklanıyor. Öne çıkan başlıklar: frontiers in surgery. 2026. Anahtar kavramlar: case, report, supernumerary, thoracolomber (bel bölgesi), vertebrae, young.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43178909/
+
+Orijinal Başlık: Nurse burnout, fatigue, and low back pain: cross-sectional and mendelian randomization analyses.
+Türkçe Başlık : Nurse burnout, fatigue, and bel ağrısı: cross-sectional and mendelian randomization analyses.
+Türkçe Özet   : Bu içerik nurse burnout, fatigue, and bel ağrısı: cross-sectional and mendelian randomization analyses. konusuna odaklanıyor. Öne çıkan başlıklar: frontiers in public health. 2026. Anahtar kavramlar: nurse, burnout, fatigue, low, back, ağrı.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43178404/
+
+
+D) HABER / BLOG – Gündem
+------------------------------------------------------------------------
+Başlık: Dünya belini doğrultamıyor: Bel ağrısı şikayetleri yüzde 64 arttı - TRT Haber
+Özet  : Dünya belini doğrultamıyor: Bel ağrısı şikayetleri yüzde 64 arttı &nbsp;&nbsp; TRT Haber Dünya belini doğrultamıyor: Bel ağrısı şikayetleri yüzde 64 arttı - TRT Haber.
+Bağlantı: https://news.google.com/rss/articles/CBMitAFBVV95cUxQYzUwVW9BUVhBTGljdG04LW1vNjdrUkpTMmZPVWROOEFqYVFUMEIweUc1MHNmYklPQm9DcnRJM0laNFBsMzVfemhQYkFsam9iT2pKZWdVTElVbTk3aWhRM3BDTFVvNWFRYXVFM09jR3FSRzhjMndwT0twaklHSy01MzQ2X3pFRWdsUXFma05RYkpBZ1RTNjdnaTlzWFBCaXVFQVNwRzNuTWgzT3B1SUoxSldoTWk?oc=5
+
+Başlık: Kadınlar bel ağrısının yükünü erkeklerden daha fazla taşıyor - Euronews.com
+Özet  : Kadınlar bel ağrısının yükünü erkeklerden daha fazla taşıyor &nbsp;&nbsp; Euronews.com Kadınlar bel ağrısının yükünü erkeklerden daha fazla taşıyor - Euronews.com.
+Bağlantı: https://news.google.com/rss/articles/CBMipAFBVV95cUxOdTJyNV9yNWJhemNoNFFUNG1lZmtkNVZKQVRHa0tmZHJ6b0JjeGdvMmRBNnFKLWdESmxRb25WTS12TDJzRm56aGJMaUZBbHNoNWJwRWpFa05iWklnbnE0QmY3NzJVckc0WlpreUlsUFNqYUxiWjNNdFNHaXNqV0lSSmI3aTFSU283WWgydVFyNWxjaUY4cVh2MVNOZmRtQ1JqTC1xRg?oc=5
+
+Başlık: Araştırmaya göre, dünya genelinde bel ağrısı çekenlerin sayısı yüzde 64 arttı - Anadolu Ajansı
+Özet  : Araştırmaya göre, dünya genelinde bel ağrısı çekenlerin sayısı yüzde 64 arttı &nbsp;&nbsp; Anadolu Ajansı Araştırmaya göre, dünya genelinde bel ağrısı çekenlerin sayısı yüzde 64 arttı - Anadolu Ajansı.
+Bağlantı: https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUnZLWFFacFVxeTRjOXlvN0JQZkVWSS1qWWhXX2Q2a1pEWUhJSFhiM3FvZTQ3SUU4Y3R2WEFzclJRUGpVbEVMQVVXb3JVUWlzVjI2dVUxSVZkdDlWUWVsNXAwcjYzM0tLZFM4TkVvY2Z6VHozcjBHTy1RM2NqZXQ3S1JMQ2dHdWhEODJjbkFENkxWbHlEby1tdzVWNk5TUmlMcWNOcUN4eFh5NzJpcEpwZktrcjVPTUV0Y2FJQ0tWT2RITGlkS1JZZFBCd3BiaFlUY3c?oc=5
+
+
+========================================================================
+SKOLYOZ SERISI — DERLEME (2026-12-13)
+========================================================================
+Yeni kaynak sayısı: 8
+Dağılım: Cochrane=0 | PubMed=3 | medRxiv=0 | Haber=5
+GitHub dosyası: out/skolyoz/2026-12-13_20261213T224302Z.md
+
+B) PUBMED – Hakemli Makaleler
+------------------------------------------------------------------------
+Orijinal Başlık: Brittle Bone Society best practice management recommendations for adults with severe Osteogenesis Imperfecta (OI), including type III OI: a consensus statement from a multi-disciplinary severe OI working group.
+Türkçe Başlık : Brittle bone society best practice management recommendations for adults with severe osteogenesis imperfecta (oi), including type iii oi: a consensus statement from a multi-disciplinary severe oi working group.
+Türkçe Özet   : Bu içerik brittle bone society best practice management recommendations for adults with severe osteogenesis imperfecta (oi), including type iii oi: a consensus statement from a multi-disciplinary severe oi working group. konusuna odaklanıyor. Öne çıkan başlıklar: orphanet journal of rare diseases. 2026 sep 8. Anahtar kavramlar: severe, brittle, bone, society, best, practice.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43167894/
+
+Orijinal Başlık: Instrumenting the patient: digital health literacy and patient empowerment in scoliosis care-a narrative review.
+Türkçe Başlık : Instrumenting the patient: digital health literacy and patient empowerment in skolyoz care-a narrative review.
+Türkçe Özet   : Bu içerik instrumenting the patient: digital health literacy and patient empowerment in skolyoz care-a narrative review. konusuna odaklanıyor. Öne çıkan başlıklar: spine deformity. 2026 dec 10. Anahtar kavramlar: patient, instrumenting, digital, health, literacy, empowerment.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43167530/
+
+Orijinal Başlık: AI-enabled closed-loop management of adolescent idiopathic scoliosis: Digital sensing, predictive modeling and adaptive care.
+Türkçe Başlık : Ai-enabled closed-loop management of adolescent idiopathic skolyoz: digital sensing, predictive modeling and adaptive care.
+Türkçe Özet   : Bu içerik ai-enabled closed-loop management of adolescent idiopathic skolyoz: digital sensing, predictive modeling and adaptive care. konusuna odaklanıyor. Öne çıkan başlıklar: digital health. 2026 jan-dec. Anahtar kavramlar: digital, enabled, closed, loop, management, adolescent.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43163074/
+
+
+D) HABER / BLOG – Gündem
+------------------------------------------------------------------------
+Başlık: Göremediği dünyada tiyatroyla kendine yeni bir dünya kurdu İhlas Haber Ajansı - İhlas Haber Ajansı
+Özet  : Göremediği dünyada tiyatroyla kendine yeni bir dünya kurdu İhlas Haber Ajansı &nbsp;&nbsp; İhlas Haber Ajansı Göremediği dünyada tiyatroyla kendine yeni bir dünya kurdu İhlas Haber Ajansı - İhlas Haber Ajansı.
+Bağlantı: https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ1JFUDVfUmNTMEFrOWRKY0VTbk94cXVSb0ZVQjN2a3N5dlFIMVc1SHVPbEFUZTFTNjUyT2pOWElzT1dMOXhocmRvQUJnLThDa2JxdmJNR3BRUHEzOWNVaENXNS1NRU1rNFEyUWhWbWJqNEUzUUtJU0RiSUtRZ1RHSTZvNU1WWlNQTVV5WXl1NU5HNzJiVzFwRTJOam03LWVWclV4eXR5UDUyZlQ3?oc=5
+
+Başlık: Fizyoterapist Şevval Cihan, Söğütlü’de Kendi Kliniğini Açtı - Akçaabat Haber
+Özet  : Fizyoterapist Şevval Cihan, Söğütlü’de Kendi Kliniğini Açtı &nbsp;&nbsp; Akçaabat Haber Fizyoterapist Şevval Cihan, Söğütlü’de Kendi Kliniğini Açtı - Akçaabat Haber.
+Bağlantı: https://news.google.com/rss/articles/CBMipgFBVV95cUxPMDFKSFRoZENhaGFtdlB2WlluUUMtT2h4WXV5N3hVZU40N3pkT1pFQVFORlFQWTN0NjlQZl9Eel8wNGdNSElGb250Mkp5REllRkVKWEFBTkR1djJMMW1xcUM5SXBtM2ZaMWdpNS1qUl9iUUduRUQwNURnZ1FRRHExNUxWZVk5eXVuaGN1cl9PN1YzTEM2U0tPSGdmMUQxZ2wwMVk2Vk9R0gG2AUFVX3lxTE5RUUpMWWpJV3JnT0g3NWo4SzNnXzRfTjJMcU5MNllwMEoySkhVaUtYU0lCaGM4c2E4QzZTQjU5aUx0eXE1MzNqdU9sWE5ZYUg4ZnZ3a3AwMEtXRDhSRDB2TlJQb3BNdXhTVExrMXVyUGIzdXhhUEpFSWRSbDNSRWM0YUU0cU5NRFJJRVlmYzQ4dUxFbG5RX1BNUmtvbngwNnZGVFdGNHp1dFhIS3lHZFBXQnNuN3VB?oc=5
+
+Başlık: Siirt’te Skolyoz Çekimleri Artık Kentte Yapılacak: Yeni Cihaz Hizmete Girdi - Kurtalan Gazetesi
+Özet  : Siirt’te Skolyoz Çekimleri Artık Kentte Yapılacak: Yeni Cihaz Hizmete Girdi &nbsp;&nbsp; Kurtalan Gazetesi Siirt’te Skolyoz Çekimleri Artık Kentte Yapılacak: Yeni Cihaz Hizmete Girdi - Kurtalan Gazetesi.
+Bağlantı: https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRm8xUVVfVFJjRHl6TjdUYnNWVDkwQWFPN01FM1FFVERiTWs4Zk5Rd1dvSHNPNUpTZ2tCUi1vWUFOUERYVmJyWHh6T2RvQ1lVNnREM1hiQmVaVkZJZEhSYndXQzFNbTUtUURUVGh5YWpPRkgxSl9JemczOExRVmdEZERVWlY2dWUwTkRPUUgwT2FQWjVPcF9lSHd1Z216b1ZYaE5uRC1pSmhtVzhMQmNSRWYtbVVydDFjdXU2SzdJYzNIXzQ?oc=5
+
+
+========================================================================
+OMUZ SERISI — DERLEME (2026-12-13)
+========================================================================
+Yeni kaynak sayısı: 11
+Dağılım: Cochrane=0 | PubMed=3 | medRxiv=0 | Haber=8
+GitHub dosyası: out/omuz/2026-12-13_20261213T224302Z.md
+
+B) PUBMED – Hakemli Makaleler
+------------------------------------------------------------------------
+Orijinal Başlık: Evidence-Based Knowledge and Clinical Practice Patterns Regarding Frozen Shoulder Rehabilitation Among Physiotherapists in Saudi Arabia: A Cross-Sectional Survey.
+Türkçe Başlık : Evidence-based knowledge and clinical practice patterns regarding donuk omuz rehabilitasyon among physiotherapists in saudi arabia: a cross-sectional survey.
+Türkçe Özet   : Bu içerik evidence-based knowledge and clinical practice patterns regarding donuk omuz rehabilitasyon among physiotherapists in saudi arabia: a cross-sectional survey. konusuna odaklanıyor. Öne çıkan başlıklar: journal of clinical medicine. 2026 nov 29. Anahtar kavramlar: clinical, evidence, based, knowledge, practice, patterns.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43175322/
+
+Orijinal Başlık: From pain to participation: exploring patients' views of rehabilitation following reverse shoulder arthroplasty.
+Türkçe Başlık : From pain to participation: exploring patients' views of rehabilitasyon following reverse omuz arthroplasty.
+Türkçe Özet   : Bu içerik from ağrı to participation: exploring patients' views of rehabilitasyon following reverse omuz arthroplasty. konusuna odaklanıyor. Öne çıkan başlıklar: bmc musculoskeletal disorders. 2026 dec 9. Anahtar kavramlar: ağrı, participation, exploring, patients, views, rehabilitasyon.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43173464/
+
+Orijinal Başlık: Comparative Effects of Dry Needling, Routine Physiotherapy, and Their Combination on Pain, Disability and Shoulder Mobility in Individuals With Chronic Shoulder Pain and Posterior Shoulder Tightness: A Randomised Controlled Trial.
+Türkçe Başlık : Comparative effects of dry needling, routine fizyoterapi, and their combination on pain, disability and omuz mobility in individuals with chronic omuz pain and posterior omuz tightness: a randomised controlled klinik çalışma.
+Türkçe Özet   : Bu içerik comparative effects of dry needling, routine fizyoterapi, and their combination on ağrı, disability and omuz mobility in individuals with chronic omuz ağrı and posterior omuz tightness: a randomised controlled klinik çalışma. konusuna odaklanıyor. Öne çıkan başlıklar: musculoskeletal care. 2026 dec. Anahtar kavramlar: omuz, ağrı, comparative, effects, dry, needling.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43155887/
+
+
+D) HABER / BLOG – Gündem
+------------------------------------------------------------------------
+Orijinal Başlık: Tsitsipas gitti, yerine Griekspoor geliyor - Fotospor
+Türkçe Başlık : Tsitsipas gitti, yerine griekspoor geliyor - fotospor
+Türkçe Özet   : Bu içerik tsitsipas gitti, yerine griekspoor geliyor - fotospor konusuna odaklanıyor. Öne çıkan başlıklar: tsitsipas gitti, yerine griekspoor geliyor &nbsp;&nbsp; fotospor. Anahtar kavramlar: tsitsipas, gitti, yerine, griekspoor, geliyor, fotospor.
+Bağlantı: https://news.google.com/rss/articles/CBMiigFBVV95cUxOUC1USEttak1IN2Z2Y2dVSXEzdE0xTlFwUWk2V0RBUEJ2MzRad0s0Z2ZMLVZFYXhGa2V2d2hlLUhvNkxRZmx2eDJqTUJGX2lfSzExN0FYX2RabmhpUEhDOTFNb0xxVVBXZmEzd21fYW9TZkpGSFRNZTdQNWRDenNBbmpLWHBFR0pVM0E?oc=5
+
+Başlık: Unionistas, Reina Sofía'da yılı Ponferradina ile 0-0 beraberlikle kapattı - 懂球帝
+Özet  : Unionistas, Reina Sofía'da yılı Ponferradina ile 0-0 beraberlikle kapattı &nbsp;&nbsp; 懂球帝 Unionistas, Reina Sofía'da yılı Ponferradina ile 0-0 beraberlikle kapattı - 懂球帝.
+Bağlantı: https://news.google.com/rss/articles/CBMiT0FVX3lxTE9uZXdUUzBjbmhOb2FFcC16cU5qbnpFQjZNX1JxU0ZXb3hjU3p5NWd3QTQtMDhpck1vakU4V2VIZWpoM1NxaUxlSnZld0RKVXc?oc=5
+
+Başlık: Ağrın sana ne söylüyor? - Şalom Gazetesi
+Özet  : Ağrın sana ne söylüyor? &nbsp;&nbsp; Şalom Gazetesi
+Bağlantı: https://news.google.com/rss/articles/CBMibEFVX3lxTFBSaHpsNVpjRDVRanBMNzNZWGdzOWNGRHFmcW9UdzZSSWZtalFxYzNWUWFDZVNMZzJiUEJsSHluZEdHR0NJMklOcDJxUlVmM2RkTllWbzBfdEdILUR0RTJDZDJaRTZDblE2OXlHdw?oc=5
+
