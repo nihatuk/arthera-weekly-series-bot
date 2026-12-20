@@ -1,0 +1,138 @@
+ARTHERA CLINIC – FİZYOTERAPİ GÜNDEM ÖZETİ (2026-12-20)
+========================================================================
+
+Bu e-posta otomatik derlenmiştir. Tıbbi öneri yerine geçmez.
+Kişisel durumunuz için fizyoterapistinize/hekiminize danışınız.
+
+GENEL ÖZET (Bu çalıştırma)
+------------------------------------------------------------------------
+• Cochrane (Sistematik Derleme): 0
+• PubMed (Hakemli Makale):      19
+• medRxiv (Ön Baskı/Preprint):  0
+• Haber & Blog (Google News):   34
+
+NOTLAR
+------------------------------------------------------------------------
+• Cochrane sistematik derlemeler genelde yüksek kanıt düzeyi sağlar.
+• medRxiv içerikleri ön baskıdır; hakem değerlendirmesinden geçmemiş olabilir.
+• Detay içerikler GitHub repo içinde out/ klasöründe dosya olarak saklanır.
+
+========================================================================
+BEL AĞRISI SERISI — DERLEME (2026-12-20)
+========================================================================
+Yeni kaynak sayısı: 28
+Dağılım: Cochrane=0 | PubMed=8 | medRxiv=0 | Haber=20
+GitHub dosyası: out/bel_agrisi/2026-12-20_20261220T130734Z.md
+
+B) PUBMED – Hakemli Makaleler
+------------------------------------------------------------------------
+Orijinal Başlık: Construction and Experience Analysis of a Patient Journey Map for Patients with Chronic Lumbar Muscle Strain: A Qualitative Study.
+Türkçe Başlık : Construction and experience analysis of a patient journey map for patients with chronic lomber (bel bölgesi) muscle strain: a qualitative study.
+Türkçe Özet   : Bu içerik construction and experience analysis of a patient journey map for patients with chronic lomber (bel bölgesi) muscle strain: a qualitative study. konusuna odaklanıyor. Öne çıkan başlıklar: patient preference and adherence. 2026. Anahtar kavramlar: patient, construction, experience, analysis, journey, map.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43217505/
+
+Orijinal Başlık: International survey of interventional spine providers on the localization of the lumbar medial branches on gross anatomical and fluoroscopic models.
+Türkçe Başlık : International survey of interventional spine providers on the localization of the lomber (bel bölgesi) medial branches on gross anatomical and fluoroscopic models.
+Türkçe Özet   : Bu içerik international survey of interventional spine providers on the localization of the lomber (bel bölgesi) medial branches on gross anatomical and fluoroscopic models. konusuna odaklanıyor. Öne çıkan başlıklar: interventional ağrı medicine. 2026 dec. Anahtar kavramlar: interventional, international, survey, spine, providers, localization.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43217056/
+
+Orijinal Başlık: Differences in brain activity and functional connectivity in people with chronic low back pain versus healthy controls: a systematic review of fMRI studies.
+Türkçe Başlık : Differences in brain activity and functional connectivity in people with chronic bel ağrısı versus healthy controls: a sistematik derleme of fmri studies.
+Türkçe Özet   : Bu içerik differences in brain activity and fonksiyonal connectivity in people with chronic bel ağrısı versus healthy controls: a sistematik derleme of fmri studies. konusuna odaklanıyor. Öne çıkan başlıklar: the journal of ağrı. 2026 dec 19. Anahtar kavramlar: ağrı, differences, brain, activity, fonksiyonal, connectivity.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43216795/
+
+
+D) HABER / BLOG – Gündem
+------------------------------------------------------------------------
+Başlık: Kadınlar erkeklerden daha fazla bel ağrısı çekiyor - Hürriyet
+Özet  : Kadınlar erkeklerden daha fazla bel ağrısı çekiyor &nbsp;&nbsp; Hürriyet Kadınlar erkeklerden daha fazla bel ağrısı çekiyor - Hürriyet.
+Bağlantı: https://news.google.com/rss/articles/CBMimAFBVV95cUxOeDZXRHVNeEpjN0hpQmVCZVRsWDZsYi1RTWNzUHVQUXc3cEo0ZXdVTG5YTEFuV3JXSjI4dm9ZWmk4RlNjRkNZSmZoWU1WcWI2aDA1bjVtSGpIdFdGWHF6bDVpRjhRZkFvbFU1Um1sYVBGYjJyanhXbW9XclBTOXZleUtDNGxWZjZUNVEzVVN4OGJuUDl4RF9qYg?oc=5
+
+Başlık: Bel Ağrısı Şikâyetleri Yüzde 64 Arttı - Bomba 32
+Özet  : Bel Ağrısı Şikâyetleri Yüzde 64 Arttı &nbsp;&nbsp; Bomba 32 Bel Ağrısı Şikâyetleri Yüzde 64 Arttı - Bomba 32.
+Bağlantı: https://news.google.com/rss/articles/CBMibkFVX3lxTE9SYU9GbEJEYVVpSTlWZFFaczN2Tm9jNGxreHYyT01BaUxLeUVmejJ5TU1wZWRLbXZLV1I0Vk1ocXVWeFdfOXgxS09fNnczVmtxTG12S2hYNmpVTnJqS2tDMkFMNzlWOFNuRGtlS0h3?oc=5
+
+Başlık: Bel ağrısı - Engelliliğin önde gelen nedenlerinden biri. - Vietnam.vn
+Özet  : Bel ağrısı - Engelliliğin önde gelen nedenlerinden biri. Bel ağrısı - Engelliliğin önde gelen nedenlerinden biri.
+Bağlantı: https://news.google.com/rss/articles/CBMifEFVX3lxTE1Vbzc3WldISDJDLW55Zk03dUVxMjVveXB6Tm9USHI1ODZUSGtfajBrZlRwdzRpQ1lpVnQ5c2lsdllHaVpfeVFaNnFpaVJSNzJCY1RSUVVwdGx5TjVVRmhQWGtOOXFrX254UlBkOVNPVTZIOEdqZlM1U1pIYXA?oc=5
+
+
+========================================================================
+SKOLYOZ SERISI — DERLEME (2026-12-20)
+========================================================================
+Yeni kaynak sayısı: 10
+Dağılım: Cochrane=0 | PubMed=3 | medRxiv=0 | Haber=7
+GitHub dosyası: out/skolyoz/2026-12-20_20261220T130734Z.md
+
+B) PUBMED – Hakemli Makaleler
+------------------------------------------------------------------------
+Orijinal Başlık: Controlled studies of Schroth-based exercise for adolescent idiopathic scoliosis: a scoping review.
+Türkçe Başlık : Controlled studies of schroth-based egzersiz for adolescent idiopathic skolyoz: a scoping review.
+Türkçe Özet   : Bu içerik controlled studies of schroth-based egzersiz for adolescent idiopathic skolyoz: a scoping review. konusuna odaklanıyor. Öne çıkan başlıklar: frontiers in rehabilitasyon sciences. 2026. Anahtar kavramlar: controlled, studies, schroth, based, egzersiz, adolescent.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43207837/
+
+Orijinal Başlık: Correction: The effectiveness of two different exercise approaches in adolescent idiopathic scoliosis: A single-blind, randomized-controlled trial.
+Türkçe Başlık : Correction: the effectiveness of two different egzersiz approaches in adolescent idiopathic skolyoz: a single-blind, randomize-controlled klinik çalışma.
+Türkçe Özet   : Bu içerik correction: the effectiveness of two different egzersiz approaches in adolescent idiopathic skolyoz: a single-blind, randomize-controlled klinik çalışma. konusuna odaklanıyor. Öne çıkan başlıklar: plos one. 2026. Anahtar kavramlar: correction, effectiveness, two, different, egzersiz, approaches.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43197729/
+
+Orijinal Başlık: Effects of exercise-based interventions on pulmonary and physical function in adolescents with idiopathic scoliosis: a systematic review and meta-analysis.
+Türkçe Başlık : Effects of egzersiz-based interventions on pulmonary and physical function in adolescents with idiopathic skolyoz: a sistematik derleme and meta-analiz.
+Türkçe Özet   : Bu içerik effects of egzersiz-based interventions on pulmonary and physical fonksiyon in adolescents with idiopathic skolyoz: a sistematik derleme and meta-analiz. konusuna odaklanıyor. Öne çıkan başlıklar: fizyoterapi theory and practice. 2026 dec 15. Anahtar kavramlar: effects, egzersiz, based, interventions, pulmonary, physical.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43191122/
+
+
+D) HABER / BLOG – Gündem
+------------------------------------------------------------------------
+Başlık: 13 yaşındaki kız çocuğu, skolyoz ameliyatının ardından iyileşiyor. - Vietnam.vn
+Özet  : 13 yaşındaki kız çocuğu, skolyoz ameliyatının ardından iyileşiyor. 13 yaşındaki kız çocuğu, skolyoz ameliyatının ardından iyileşiyor.
+Bağlantı: https://news.google.com/rss/articles/CBMikgFBVV95cUxOMjdScTBRd1duTzltLW5aRTdqUFFBY05Ua1hpbHZPaTM3YW9PV21DWTBUT2FlWDR3XzR0NGplcXZZRXk5b1pVaWNfdzVSVzc1TW5za2NyR2JvOE50Tm5CZ0plUWpBQmR0WnJ3YW5UeWlSX2ducm9vZjVoWU16dFcwc0lVZmlaY01ydV9fYXh2T2RKUQ?oc=5
+
+Başlık: Kayseri'de 13 yaşındaki Melike Naz yaşam mücadelesini kaybetti! - Kayseri Olay Haber
+Özet  : Kayseri'de 13 yaşındaki Melike Naz yaşam mücadelesini kaybetti! Kayseri'de 13 yaşındaki Melike Naz yaşam mücadelesini kaybetti!
+Bağlantı: https://news.google.com/rss/articles/CBMinwFBVV95cUxQRUhZckloSld3VmdFa1owNHVZY0FkTzQ0cTFjRlRLamlCZnc2cm55eDFqZU0tZFFwcm5oQlJyMndVdm9Fbi1MTUR3YkxjaGdqa2piTmk2RHZXSnhFXzV5dE5Sb25HeTFvUW81OFFrbERtV21oSXNGVEpMc0Q4YkFnOGM2WHVMVExrOXJIQU5EcS1sclZxV2dva1d5Y0R5ME0?oc=5
+
+Başlık: 24 haftalıkken, sadece 600 gram ağırlığında prematüre olarak dünyaya gelen bir kız bebeğin mucizevi bir şekilde hayatta kalması. - Vietnam.vn
+Özet  : 24 haftalıkken, sadece 600 gram ağırlığında prematüre olarak dünyaya gelen bir kız bebeğin mucizevi bir şekilde hayatta kalması. 24 haftalıkken, sadece 600 gram ağırlığında prematüre olarak dünyaya gelen bir kız bebeğin mucizevi bir şekilde hayatta kalması.
+Bağlantı: https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYXprMkZLZEd6empCci1valRiVG4zNEZTcnh5ZlAzYkR2d2FHWkNpX0NhVFJLQ3dfeGdLUG9PWS1BTkRZc3BhRU5xTlI0OE81SzZkTmQ0b0Y1NDVaOVN6bHY4ME9tTDBEdmFJOFZGRkdpcHZNZnF5bWdfQ211WXRXS2Y4VlhxWHpB?oc=5
+
+
+========================================================================
+OMUZ SERISI — DERLEME (2026-12-20)
+========================================================================
+Yeni kaynak sayısı: 15
+Dağılım: Cochrane=0 | PubMed=8 | medRxiv=0 | Haber=7
+GitHub dosyası: out/omuz/2026-12-20_20261220T130734Z.md
+
+B) PUBMED – Hakemli Makaleler
+------------------------------------------------------------------------
+Orijinal Başlık: Occult Fractures of the Trapezoid, Capitate, and Hamate: A Case Report of Nonoperative Management.
+Türkçe Başlık : Occult fractures of the trapezoid, capitate, and hamate: a case report of nonoperative management.
+Türkçe Özet   : Bu içerik occult fractures of the trapezoid, capitate, and hamate: a case report of nonoperative management. konusuna odaklanıyor. Öne çıkan başlıklar: cureus. 2026 nov. Anahtar kavramlar: occult, fractures, trapezoid, capitate, hamate, case.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43217559/
+
+Orijinal Başlık: Effectiveness of transcutaneous electrical nerve stimulation in subacromial shoulder pain: A systematic review and meta-analysis.
+Türkçe Başlık : Effectiveness of transcutaneous electrical nerve stimulation in subacromial omuz pain: a sistematik derleme and meta-analiz.
+Türkçe Özet   : Bu içerik effectiveness of transcutaneous electrical nerve stimulation in subacromial omuz ağrı: a sistematik derleme and meta-analiz. konusuna odaklanıyor. Öne çıkan başlıklar: journal of back and musculoskeletal rehabilitasyon. 2026 dec 19. Anahtar kavramlar: effectiveness, transcutaneous, electrical, nerve, stimulation, subacromial.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43216244/
+
+Orijinal Başlık: Comparative effectiveness of strengthening-focused exercise versus other conservative treatments for rotator cuff pathology: a systematic review and meta-analysis of randomized controlled trials.
+Türkçe Başlık : Comparative effectiveness of strengthening-focused egzersiz versus other conservative treatments for rotator manşet pathology: a sistematik derleme and meta-analiz of randomize controlled klinik çalışmas.
+Türkçe Özet   : Bu içerik comparative effectiveness of strengthening-focused egzersiz versus other conservative treatments for rotator manşet pathology: a sistematik derleme and meta-analiz of randomize controlled klinik çalışmas. konusuna odaklanıyor. Öne çıkan başlıklar: bmc sports science, medicine & rehabilitasyon. 2026 sep 28. Anahtar kavramlar: comparative, effectiveness, strengthening, focused, egzersiz, versus.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43207058/
+
+
+D) HABER / BLOG – Gündem
+------------------------------------------------------------------------
+Başlık: Boyun ve omuz ağrısı için düzenli olarak ağrı kesici ilaç kullanıldığında birçok olağandışı belirti ortaya çıkabilir. - Vietnam.vn
+Özet  : Boyun ve omuz ağrısı için düzenli olarak ağrı kesici ilaç kullanıldığında birçok olağandışı belirti ortaya çıkabilir. Boyun ve omuz ağrısı için düzenli olarak ağrı kesici ilaç kullanıldığında birçok olağandışı belirti ortaya çıkabilir.
+Bağlantı: https://news.google.com/rss/articles/CBMioAFBVV95cUxQNGNzS3pyMUpIbFJpVTdHd1hYNlVmeFBtOWJXZWRQS0xYcHlFcENxQkE5dFE4Y0M1Ti1XbkNwWEk1N2VyVmUxWnhRYnBWWGlILW9VVF93bmJtR3V3VHdfXzVrMEJjZFRranlGTnF4UnZtQy1YNEJyNEstWlRjYmVjZ2RIWGc4dkF2SEdkc3JGcld4ZjNJb3F5Y3VfNmlYck90?oc=5
+
+Başlık: ‘Gece uykudan uyandıran omuz ağrıları göz ardı edilmemeli’ - Milliyet
+Özet  : ‘Gece uykudan uyandıran omuz ağrıları göz ardı edilmemeli’ &nbsp;&nbsp; Milliyet ‘Gece uykudan uyandıran omuz ağrıları göz ardı edilmemeli’ - Milliyet.
+Bağlantı: https://news.google.com/rss/articles/CBMiowFBVV95cUxOYWVlZjh6MzkxbnZncEsxXzM0ZUVJUTlUTThoMGExbGd2QVNWSmh1TU1vSlhNZ2xxY3luVUd3WUs3MGFVcHZRUHRvT1B5UklhMkxKSGpmY0t0NnpvSXlucFRGc002NG0xT1NRT2trTC1fX0N4V3JGVjZPWWhhbDlrdFYzems5LVVBTDJJWUFJUHBseGQ4Nm1pNTVaS2VYTUJob0xB?oc=5
+
+Başlık: Yılın Antrenörü ödülü Zverev'in babasına - Fotospor
+Özet  : Yılın Antrenörü ödülü Zverev'in babasına &nbsp;&nbsp; Fotospor Yılın Antrenörü ödülü Zverev'in babasına - Fotospor.
+Bağlantı: https://news.google.com/rss/articles/CBMihwFBVV95cUxQT3FMMHFoRkp2M3hOdEVKYkdIMFpBMmluVXNXN0JLbW5jZXBVSHp0cU9mRVptcjZxaF84RE4tSFJUY0dyNGNUR1VlYnlRaFMyQjZpR3JJaXZnNzFiWV94SDhiRHp3Z2psZUhTQjh0S3lxTDNZLV90cTB5NkV0c2FjZXktRUFJMzg?oc=5
+
