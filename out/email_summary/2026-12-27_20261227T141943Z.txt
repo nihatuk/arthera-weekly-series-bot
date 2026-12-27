@@ -1,0 +1,133 @@
+ARTHERA CLINIC – FİZYOTERAPİ GÜNDEM ÖZETİ (2026-12-27)
+========================================================================
+
+Bu e-posta otomatik derlenmiştir. Tıbbi öneri yerine geçmez.
+Kişisel durumunuz için fizyoterapistinize/hekiminize danışınız.
+
+GENEL ÖZET (Bu çalıştırma)
+------------------------------------------------------------------------
+• Cochrane (Sistematik Derleme): 0
+• PubMed (Hakemli Makale):      14
+• medRxiv (Ön Baskı/Preprint):  0
+• Haber & Blog (Google News):   39
+
+NOTLAR
+------------------------------------------------------------------------
+• Cochrane sistematik derlemeler genelde yüksek kanıt düzeyi sağlar.
+• medRxiv içerikleri ön baskıdır; hakem değerlendirmesinden geçmemiş olabilir.
+• Detay içerikler GitHub repo içinde out/ klasöründe dosya olarak saklanır.
+
+========================================================================
+BEL AĞRISI SERISI — DERLEME (2026-12-27)
+========================================================================
+Yeni kaynak sayısı: 34
+Dağılım: Cochrane=0 | PubMed=8 | medRxiv=0 | Haber=26
+GitHub dosyası: out/bel_agrisi/2026-12-27_20261227T141928Z.md
+
+B) PUBMED – Hakemli Makaleler
+------------------------------------------------------------------------
+Orijinal Başlık: Association of lumbosacral transitional vertebrae with paraspinal muscle morphology in adults with low back pain: an age-matched and sex-matched cross-sectional MRI study at a tertiary-care centre in India.
+Türkçe Başlık : Association of lumbosacral transitional vertebrae with paraspinal muscle morphology in adults with bel ağrısı: an age-matched and sex-matched cross-sectional mri study at a tertiary-care centre in india.
+Türkçe Özet   : Bu içerik association of lumbosacral transitional vertebrae with paraspinal muscle morphology in adults with bel ağrısı: an age-matched and sex-matched cross-sectional mri study at a tertiary-care centre in india. konusuna odaklanıyor. Öne çıkan başlıklar: bmj open. 2026 dec 26. Anahtar kavramlar: matched, association, lumbosacral, transitional, vertebrae, paraspinal.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43243324/
+
+Orijinal Başlık: Barriers and facilitators to integrating the biopsychosocial model in the management of non-specific low back pain: a qualitative study of Singapore-based physiotherapists.
+Türkçe Başlık : Barriers and facilitators to integrating the biopsychosocial model in the management of non-specific bel ağrısı: a qualitative study of singapore-based physiotherapists.
+Türkçe Özet   : Bu içerik barriers and facilitators to integrating the biopsychosocial model in the management of non-specific bel ağrısı: a qualitative study of singapore-based physiotherapists. konusuna odaklanıyor. Öne çıkan başlıklar: bmj open. 2026 dec 26. Anahtar kavramlar: barriers, facilitators, integrating, biopsychosocial, model, management.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43243310/
+
+Orijinal Başlık: A Shared Nerve Is Not a Shared Therapy: A Tiered PICOT Framework for Evaluating Therapies That Stimulate the Lumbar Medial Branch.
+Türkçe Başlık : A shared nerve is not a shared therapy: a tiered picot framework for evaluating therapies that stimulate the lomber (bel bölgesi) medial branch.
+Türkçe Özet   : Bu içerik a shared nerve is not a shared therapy: a tiered picot framework for evaluating therapies that stimulate the lomber (bel bölgesi) medial branch. konusuna odaklanıyor. Öne çıkan başlıklar: international journal of spine surgery. 2026 dec 26. Anahtar kavramlar: shared, nerve, not, therapy, tiered, picot.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43243276/
+
+
+D) HABER / BLOG – Gündem
+------------------------------------------------------------------------
+Başlık: Yürürken bel ağrısı yaşayanlar dikkat! Uzman isim ciddi sağlık sorunlarına karşı uyardı - Bu Sabah Malatya
+Özet  : Uzman isim ciddi sağlık sorunlarına karşı uyardı &nbsp;&nbsp; Bu Sabah Malatya Uzman isim ciddi sağlık sorunlarına karşı uyardı - Bu Sabah Malatya.
+Bağlantı: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSHRPSWh0ZjdPUlBnX0VqR2NqYnZWcHVscFJLTmo0aV9tMG1RVTJvZDBiMUR1Ym1LcmpBYzN0NU0wdHZTekFvdG1WaHZ2Y2F1MDU4MDRDMUx0UjZPa1VleGI2ZGYyUlBNOENJWmZydGkyN3dmeWJQaXBzR1NQcXdkSTdqczdreUxpcUFzMGJ6SkpxVDZGRUhIWjdQSUx5cjlNU2JYcUgwTzdHUWdVbE9vclZ6QWFnTjNz?oc=5
+
+Başlık: Bel ağrısında doğru tanı ve tedavi yöntemleri konuşuldu - Nirvana Haber
+Özet  : Bel ağrısında doğru tanı ve tedavi yöntemleri konuşuldu &nbsp;&nbsp; Nirvana Haber Bel ağrısında doğru tanı ve tedavi yöntemleri konuşuldu - Nirvana Haber.
+Bağlantı: https://news.google.com/rss/articles/CBMijwFBVV95cUxQWXA2NmZFdXZnUWhWY3hwQl85OXRJZFlITlFpVV9tUHJtQ2RyWWVXQkdob0liZ0xyYTlwQ3F6MXpGWko1ckVRY0ZGNUtqeEZzcVhGMHJ3aTNWZ1VjeXo2amZ2WjhiVkFlUlZ4TjQ1U2xlU3NVamFaZmowVHRSY1BmajE2Q3l3cWRmSFZNbkpoVQ?oc=5
+
+Başlık: Soğuk Havalarda Artan Bel Ağrılarının Sebebi Bel Fıtığı Olabilir - Yeşil Afşin Gazetesi
+Özet  : Soğuk Havalarda Artan Bel Ağrılarının Sebebi Bel Fıtığı Olabilir &nbsp;&nbsp; Yeşil Afşin Gazetesi Soğuk Havalarda Artan Bel Ağrılarının Sebebi Bel Fıtığı Olabilir - Yeşil Afşin Gazetesi.
+Bağlantı: https://news.google.com/rss/articles/CBMilgFBVV95cUxOb0JWZ0JxTkt4a2EzVzZ0eGc3RTJQdThGVno2VGc5NnR1YXd0WUlacmFtbXNrZnRfbEVab19KR0FWYkV4ZG9rTHlWS0MzcE1jaHpYOFlMclYyVTliMTVQLTZnblFxMGJrWDFnSVpjWTlBaHBub1oxNTNZTTEyTVh1aGt3cnFLbTFaUU5taUhORlM2bkdaeVE?oc=5
+
+
+========================================================================
+SKOLYOZ SERISI — DERLEME (2026-12-27)
+========================================================================
+Yeni kaynak sayısı: 9
+Dağılım: Cochrane=0 | PubMed=2 | medRxiv=0 | Haber=7
+GitHub dosyası: out/skolyoz/2026-12-27_20261227T141928Z.md
+
+B) PUBMED – Hakemli Makaleler
+------------------------------------------------------------------------
+Orijinal Başlık: Multimodal Assessment of Central Nervous System Plasticity in Adolescent Idiopathic Scoliosis.
+Türkçe Başlık : Multimodal assessment of central nervous system plasticity in adolescent idiopathic skolyoz.
+Türkçe Özet   : Bu içerik multimodal assessment of central nervous system plasticity in adolescent idiopathic skolyoz. konusuna odaklanıyor. Öne çıkan başlıklar: annual international conference of the ieee engineering in medicine and biology society. ieee engineering in medicine and biology society. annual international conference. 2026 jul. Anahtar kavramlar: annual, international, conference, ieee, engineering, medicine.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43232534/
+
+Orijinal Başlık: Effects of proprioceptive neuromuscular facilitation training on shoulder proprioception and postural control in adolescents with idiopathic scoliosis: a randomized controlled trial.
+Türkçe Başlık : Effects of proprioceptive neuromuscular facilitation training on omuz proprioception and postural control in adolescents with idiopathic skolyoz: a randomize controlled klinik çalışma.
+Türkçe Özet   : Bu içerik effects of proprioceptive neuromuscular facilitation training on omuz proprioception and postural control in adolescents with idiopathic skolyoz: a randomize controlled klinik çalışma. konusuna odaklanıyor. Öne çıkan başlıklar: bmc musculoskeletal disorders. 2026 sep 3. Anahtar kavramlar: effects, proprioceptive, neuromuscular, facilitation, training, omuz.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43218427/
+
+
+D) HABER / BLOG – Gündem
+------------------------------------------------------------------------
+Başlık: Gelibolu'da öğrencilere doğru duruş ve skolyoz eğitimi verildi - Habertürk
+Özet  : Gelibolu'da öğrencilere doğru duruş ve skolyoz eğitimi verildi &nbsp;&nbsp; Habertürk Gelibolu'da öğrencilere doğru duruş ve skolyoz eğitimi verildi - Habertürk.
+Bağlantı: https://news.google.com/rss/articles/CBMixwFBVV95cUxOVWtCZms3OFhfYXhtcTY2Znd6YUljODFOOE5SLUpTNXpfdU5hVzBLYlE4WEQ4bEFXYXhiQXFkaGV3aktKa0lyLWo1bGRYRENzaXFzRzhCcWpUbGw4NzRBOGRGb01kV1hPUW4tNzIyaHJtOUxxYzVNTHVTUTdMV2w2X1FSQl95RE5fOXl1TEhkYVN3YzBjTzZPc2s2dUg5OUZDalJsa2p6U2hIcUd2TUVoVHozMm4wd1p3eGZVQlEteTJYaERxcXJN?oc=5
+
+Başlık: Öğrencilere Duruş ve Skolyoz Eğitimi Verildi - Ayyıldız Gazetesi
+Özet  : Öğrencilere Duruş ve Skolyoz Eğitimi Verildi &nbsp;&nbsp; Ayyıldız Gazetesi Öğrencilere Duruş ve Skolyoz Eğitimi Verildi - Ayyıldız Gazetesi.
+Bağlantı: https://news.google.com/rss/articles/CBMihgFBVV95cUxNRlROUUNZUl9QZ1lXNWFLLXpwUDVEVDN2ckZESldIaWZzbDJwcEoxNDB0X0NJNUQ0a3hmT2U5REg1eGt6ZjN0eGtEM3M1OFpkTXluZUswdlBHaXpIeHptbVlvc3hZdXZka2w1WTN2Y1VBN3FPcV9jM1VZV3BmWlhoTXFjaWNyUQ?oc=5
+
+Başlık: Gelibolu'da fizyoterapist Nur Güler öğrencilere doğru duruş ve skolyoz eğitimi verdi - Son Dakika
+Özet  : Gelibolu'da fizyoterapist Nur Güler öğrencilere doğru duruş ve skolyoz eğitimi verdi &nbsp;&nbsp; Son Dakika Gelibolu'da fizyoterapist Nur Güler öğrencilere doğru duruş ve skolyoz eğitimi verdi - Son Dakika.
+Bağlantı: https://news.google.com/rss/articles/CBMinAFBVV95cUxOX2s3Ml9MTW5VRS1TbHZZUUd5SEMzOGRRZ3JtcHpqWjBKRURFd2VMLU1nSzlHQTN5MzZlLVVwS1dJVzVlUXVzWlJnNVhCekl6MXF3LWZfLUdFdnFUdHhrbHA1clhzOGdyeE1XVlhXSS1nQWVyYmJ4dFREcWVfeVJwdEt6T1pRSHZTMkd5eWx2dFJhNHVGX0VEeEFJTDXSAZgBQVVfeXFMTUl5SzlZWHFkZTh4NXhGd2xWd29WczloYS15NHFERUtzR1JsRzBfNXhleHRJQkdERFpfWjVDdUxUMVJIMFVzWmlMcy1ELWpQYVhOTTZRZEtMYXVpeDVzSGtoLVE4Uzk5QU1yakhZRUxweG5VSXlydi1lVzlHd0EtcG9Qa0s0NG5JYi1TSVM2SWxnd1Aya1Jkc1Y?oc=5
+
+
+========================================================================
+OMUZ SERISI — DERLEME (2026-12-27)
+========================================================================
+Yeni kaynak sayısı: 10
+Dağılım: Cochrane=0 | PubMed=4 | medRxiv=0 | Haber=6
+GitHub dosyası: out/omuz/2026-12-27_20261227T141928Z.md
+
+B) PUBMED – Hakemli Makaleler
+------------------------------------------------------------------------
+Orijinal Başlık: Psychological factors, sleep quality, and pain beliefs and perceptions as predictors of outcomes in frozen shoulder: A multicenter prospective study (FS-PSY-II).
+Türkçe Başlık : Psychological factors, sleep quality, and pain beliefs and perceptions as predictors of outcomes in donuk omuz: a multicenter prospective study (fs-psy-ii).
+Türkçe Özet   : Bu içerik psychological factors, sleep quality, and ağrı beliefs and perceptions as predictors of sonuçs in donuk omuz: a multicenter prospective study (fs-psy-ii). konusuna odaklanıyor. Öne çıkan başlıklar: musculoskeletal science & practice. 2026 dec 18. Anahtar kavramlar: psychological, factors, sleep, quality, ağrı, beliefs.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43240283/
+
+Orijinal Başlık: Wearable Sensor-Based Frozen Shoulder Rehabilitation Exercises Recognition Using Hierarchical Deep Learning Models.
+Türkçe Başlık : Wearable sensor-based donuk omuz rehabilitasyon egzersizs recognition using hierarchical deep learning models.
+Türkçe Özet   : Bu içerik wearable sensor-based donuk omuz rehabilitasyon egzersizs recognition using hierarchical deep learning models. konusuna odaklanıyor. Öne çıkan başlıklar: biosensors. 2026 nov 25. Anahtar kavramlar: wearable, sensor, based, frozen, omuz, rehabilitasyon.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43237869/
+
+Orijinal Başlık: Movement-related neck and shoulder pain in homemakers: Associated physical, behavioral, and health-related factors.
+Türkçe Başlık : Movement-related neck and omuz pain in homemakers: associated physical, behavioral, and health-related factors.
+Türkçe Özet   : Bu içerik movement-related neck and omuz ağrı in homemakers: associated physical, behavioral, and health-related factors. konusuna odaklanıyor. Öne çıkan başlıklar: journal of back and musculoskeletal rehabilitasyon. 2026 dec 24. Anahtar kavramlar: related, movement, neck, omuz, ağrı, homemakers.
+Bağlantı: https://pubmed.ncbi.nlm.nih.gov/43237150/
+
+
+D) HABER / BLOG – Gündem
+------------------------------------------------------------------------
+Başlık: Gece Uykudan Uyandıran Omuz Ağrısı Donuk Omuz Belirtisi Olabilir - CNN Türk
+Özet  : Gece Uykudan Uyandıran Omuz Ağrısı Donuk Omuz Belirtisi Olabilir &nbsp;&nbsp; CNN Türk Gece Uykudan Uyandıran Omuz Ağrısı Donuk Omuz Belirtisi Olabilir - CNN Türk.
+Bağlantı: https://news.google.com/rss/articles/CBMipgFBVV95cUxONEFPWFV4eTVEbFR5TGNUYTRNNWpCaEprYnBueGxZbDNsSXZ5OU5QRjRTUmROMG8ybF9zZW5ZXzFKaXJuQWhfcUpvOEhaSTFnX0NzRko0SmRfVjZNQkdFcmFlZTdzQzlDNXQzdENYWXVyWXpZMDllRkZTLXBNNWtYcEE4NGhrMjFuLXBCWm54LTU1a29VbmUzN1N1cjBQT1JtZ3pTWUdB?oc=5
+
+Başlık: Gece artan omuz ağrısı donuk omuz belirtisi olabilir - Sigortacı Gazetesi
+Özet  : Gece artan omuz ağrısı donuk omuz belirtisi olabilir &nbsp;&nbsp; Sigortacı Gazetesi Gece artan omuz ağrısı donuk omuz belirtisi olabilir - Sigortacı Gazetesi.
+Bağlantı: https://news.google.com/rss/articles/CBMijwFBVV95cUxPRm5XNEh1VU84RzBNbTYxTE5pcDhkc3UtTHdUOVVMdlJsYURUNTlGeEFwWUg3YkJLN0tFTGxLM0QxdnNHc0JmVHowb3VQNFRVckdEd1Q3bDVySnpadGdpZm5aZ0Fsei1GWWtoYUhjRnNtOVFNdmRLbzMtem16b2FzUUl5WmRGNXlVZmZybzJYcw?oc=5
+
+Başlık: Gece uykudan uyandıran omuz ağrısına dikkat! Nedeni donuk omuz olabilir - Ege Telgraf
+Özet  : Nedeni donuk omuz olabilir &nbsp;&nbsp; Ege Telgraf Gece uykudan uyandıran omuz ağrısına dikkat!
+Bağlantı: https://news.google.com/rss/articles/CBMingFBVV95cUxNdHBFQVVWSDhGaEhPczFxZUgzUGYwUWdDdndTcldrWUFfbzRPNDlxWnRHeVl3UEQ4RkVMU3hOYjI3bUdZMVZqNjQ1cjh5MmRyR0s3WUF0LTBFSWJIbjVkWm9NZnphWEV1MC1XUThGQnNoVWlTeVJUalFJX04zd3JzMFlkUlFCQmFsaEpZZjVmb1ZaVW54NktSeFMtTjJYUQ?oc=5
+
